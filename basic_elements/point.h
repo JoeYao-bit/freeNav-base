@@ -155,7 +155,15 @@ namespace freeNav {
         Point<T, N> operator/(const int &f) const {
             Point<T, N> val;
             for (uint i = 0; i < N; i++) {
-                val[i] += val_[i] / f;
+                val[i] = val_[i] / f;
+            }
+            return val;
+        }
+
+        Point<float, N> operator/(const float &f) const {
+            Point<float, N> val;
+            for (uint i = 0; i < N; i++) {
+                val[i] = val_[i] / f;
             }
             return val;
         }

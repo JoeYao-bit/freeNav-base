@@ -192,7 +192,7 @@ namespace freeNav {
             return val;
         }
 
-        Point<double, N> multi(const double f) const {
+        Point<double, N> multi(const double& f) const {
             Point<double, N> val;
             for (uint i = 0; i < N; i++) {
                 val[i] = val_[i] * f;
@@ -200,7 +200,15 @@ namespace freeNav {
             return val;
         }
 
-        Point<T, N> multi(const int f) const {
+        Point<float, N> multi(const float& f) const {
+            Point<float, N> val;
+            for (uint i = 0; i < N; i++) {
+                val[i] = val_[i] * f;
+            }
+            return val;
+        }
+
+        Point<T, N> multi(const int& f) const {
             Point<T, N> val;
             for (uint i = 0; i < N; i++) {
                 val[i] = val_[i] * f;

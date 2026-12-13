@@ -307,7 +307,7 @@ namespace freeNav {
 
         Point<T, N> transpose() const {
             assert(N == 2);
-            return Point<T, N>(val_[1], val_[0]);
+            return Point<T, N>{val_[1], val_[0]};
         }
 
         std::ostream &operator<<(std::ostream &os) const {

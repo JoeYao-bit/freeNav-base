@@ -513,12 +513,12 @@ namespace freeNav {
 
     void Canvas::drawTextInt(int x, int y, const char *string, const cv::Scalar &color, double scale, bool center_offset) {
 
-        int offset = center_offset ? .5 * zoom_ratio_ : 0;
+        int offset = center_offset ? -.5 * zoom_ratio_ : 0;
 
 
         cv::putText(canvas_,
                     cv::String(string),
-                    cv::Point2i((x) * zoom_ratio_ + offset, (y) * zoom_ratio_ + offset),
+                    cv::Point2i((x) * zoom_ratio_ + offset, (y+1) * zoom_ratio_ + offset),
                     cv::FONT_HERSHEY_COMPLEX,
                     scale, color, 2);
     }
